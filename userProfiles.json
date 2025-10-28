@@ -1,0 +1,56 @@
+[
+  {
+    "firstName": "Alex",
+    "lastName": "Yang",
+    "email": "alex@qq.com",
+    "dateOfBirth": "1998-05-12",
+    "address": {
+      "street": "12 Main St",
+      "city": "Beijing",
+      "state": "BJ",
+      "zipCode": "100000"
+    },
+    "preferences": {
+      "theme": "dark",
+      "language": "en",
+      "notifications": true,
+      "subscription": true
+    }
+  },
+  {
+    "firstName": "Bob",
+    "lastName": "Wang",
+    "email": "bob@gmail.com",
+    "dateOfBirth": "2000-11-03",
+      "address": {
+      "street": "22 River Rd",
+      "city": "Shanghai",
+      "state": "SH",
+      "zipCode": "200000"
+    },
+    "preferences": {
+      "theme": "light",
+      "language": "zh",
+      "notifications": false,
+      "subscription": true
+    }
+  },
+  {
+    "firstName": "Linda",
+    "lastName": "Liu",
+    "email": "linda@qq.com",
+    "dateOfBirth": "1997-07-20",
+        "address": {
+      "street": "88 Park Ave",
+      "city": "Guangzhou",
+      "state": "GD",
+      "zipCode": "510000"
+    },
+    "preferences": {
+      "theme": "dark",
+      "language": "en",
+      "notifications": true,
+      "subscription": false
+    }
+  }
+]
